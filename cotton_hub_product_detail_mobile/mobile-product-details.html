@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail (Mobile) — Cotton Hub</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97707',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#022448',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E3A5F',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDE3',
+        'light-on-secondary-container': '#4D2600',
+        'light-tertiary': '#341F00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF9FC',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#FAF9FC',
+        'light-surface-dim': '#DAD9DD',
+        'light-surface-bright': '#FAF9FC',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F4F3F7',
+        'light-surface-container': '#EEEDF1',
+        'light-surface-container-high': '#E9E7EB',
+        'light-surface-container-highest': '#E3E2E6',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E0E2EB',
+        'light-on-surface-variant': '#43474E',
+        'light-outline': '#74777F',
+        'light-outline-variant': '#C4C6CF',
+        'light-inverse-surface': '#2F3033',
+        'light-inverse-on-surface': '#F1F0F4',
+        'light-inverse-primary': '#ADC8F5',
+        'dark-primary': '#ADC8F5',
+        'dark-on-primary': '#133155',
+        'dark-primary-container': '#1E3A5F',
+        'dark-on-primary-container': '#D5E3FF',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#904D00',
+        'dark-on-secondary-container': '#FFDCC3',
+        'dark-tertiary': '#EDBF7F',
+        'dark-on-tertiary': '#452B00',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#E3E2E6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#38393C',
+        'dark-surface-container-lowest': '#0D0E11',
+        'dark-surface-container-low': '#1A1C1E',
+        'dark-surface-container': '#1E2022',
+        'dark-surface-container-high': '#292A2D',
+        'dark-surface-container-highest': '#343538',
+        'dark-on-surface': '#E3E2E6',
+        'dark-surface-variant': '#43474E',
+        'dark-on-surface-variant': '#C4C6CF',
+        'dark-outline': '#8E9199',
+        'dark-outline-variant': '#43474E',
+        'dark-inverse-surface': '#E3E2E6',
+        'dark-inverse-on-surface': '#2F3033',
+        'dark-inverse-primary': '#455F87',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Fraunces"', 'sans-serif'],
+        'headline': ['"Fraunces"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant sticky top-0 z-40">
+    <div class="px-4 py-3 flex items-center justify-between gap-3">
+      <a href="../men-mobile/MenCollectionMobile.html" aria-label="Back to Men" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </a>
+      <span class="font-headline text-title-lg text-light-primary" data-design-text-token="title-lg">Cotton Hub</span>
+      <a href="../checkout-mobile/CheckoutMobile.html" aria-label="Shopping bag" class="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded bg-light-surface-container-low border border-light-outline-variant text-light-on-surface">
+        <span class="material-symbols-outlined text-[18px] text-light-primary" aria-hidden="true">shopping_bag</span>
+        <span class="font-label text-label-sm tabular-nums bg-light-primary text-light-on-primary px-1.5 rounded-full" data-design-text-token="label-sm">3</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="flex-1 flex flex-col gap-6 pb-8">
+    <!-- Product Image -->
+    <div class="px-4 pt-4">
+      <div class="aspect-[4/5] rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmXpAlb7ubZw4JpPDz2bLDTAWRLdH4kGVXTqwtY2Jf_-vmwvp-kpjklwwwJ_JrmTycrBA1VE5hIQAt9YKULbnFWKa-rGvdZfkBRIy0squmiTqoXmEwmDs60lZkSdXbVs5dpmYjR3hDPozPvQIt87ipYA-CESwVLcoyeLh_8KgMG-EkKB0snVMbYpGFZq5zBGkKiQu1JHtk_WVtOllXhzjEpcqPYBqKE3jOF-l69TswmoDZ3pnBgg" alt="Men&#39;s Combed Cotton Crew Tee" class="w-full h-full object-cover">
+      </div>
+    </div>
+
+    <!-- Product Info -->
+    <section class="px-4 flex flex-col gap-4">
+      <div class="flex flex-col gap-1">
+        <div class="flex items-center justify-between">
+          <span class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">Cottonil</span>
+          <span class="font-label text-label-sm text-light-on-surface tabular-nums">★ 4.9 (142)</span>
+        </div>
+        <h1 class="font-display text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">Men&#39;s Cotton Crew Tee</h1>
+        <div class="flex items-center gap-2 pt-1">
+          <span class="font-mono text-title-lg text-light-primary tabular-nums">AED 24.00</span>
+          <span class="px-2 py-0.5 rounded-sm bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">In Stock in Ajman</span>
+        </div>
+        <p class="font-body text-body-md text-light-on-surface-variant">4 interest-free payments of AED 6.00 with Tabby.</p>
+      </div>
+
+      <!-- Size Selector -->
+      <div class="flex flex-col gap-2">
+        <span class="font-label text-label-md text-light-on-surface">Select Size</span>
+        <div class="grid grid-cols-5 gap-2">
+          <button type="button" class="py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md">S</button>
+          <button type="button" class="py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md">M</button>
+          <button type="button" class="py-2 rounded border-2 border-light-primary bg-light-primary text-light-on-primary font-label text-label-md">L</button>
+          <button type="button" class="py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md">XL</button>
+          <button type="button" class="py-2 rounded border border-light-outline-variant bg-light-surface-container-lowest font-label text-label-md">XXL</button>
+        </div>
+      </div>
+
+      <a href="../checkout-mobile/CheckoutMobile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded bg-light-primary text-light-on-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">shopping_bag</span>
+        <span class="font-label text-label-lg" data-design-text-token="label-lg">Add to Bag</span>
+      </a>
+
+      <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-3">
+        <p class="font-body text-body-md text-light-on-surface-variant">100% Combed Egyptian Cotton (180 GSM). Free UAE delivery above AED 200 or Ajman store pickup.</p>
+      </div>
+    </section>
+
+    <!-- Recommended Products (Mobile 2-Col) -->
+    <section class="border-t border-light-outline-variant px-4 pt-6 flex flex-col gap-4">
+      <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Recommended for Family</h2>
+      <div class="grid grid-cols-2 gap-3">
+        <a href="../product-mobile/ProductDetailMobile.html" class="rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDdPYgltTEqYWaG3u7Nu5eDCc1MVrYpk3W5ZQSJmfKJbdxeoJVSXjS8VYQJt3B5yCR0Lk6PNbEXMgWoTR1OgxPBCihKJG_Bb1QwIuQ_ZPt6CXiHmgraOJXSbuEcktabOP2z7HfO9E7MZgK-7iGYYqVX_H6vyE5xMpDsU2XlaL7sdfoX5NBieFZDwFiSOtHbJmc1mUEt4N0Ncm03SkRKyT5E8iVIIzPDky_CEXQ3T0v0X9bn4QfV_ZHT" alt="Navy Pique Polo" class="w-full aspect-[3/4] object-cover">
+          <div class="p-3 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Cotton Hub</span>
+            <h3 class="font-title text-label-lg text-light-on-surface">Navy Pique Polo</h3>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">AED 49.00</span>
+          </div>
+        </a>
+        <a href="../product-mobile/ProductDetailMobile.html" class="rounded bg-light-surface-container-lowest border border-light-outline-variant overflow-hidden flex flex-col">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBqvl_62-N7ASZfGFgzoA2S3qZ27nUSldN9pEVSRR1d5xqg14PJy_LIyVPzEzsb2gs412iHwJ_zVrsL_fhr0bgFB-BQha2R80PzI5jKixKZFs2wYKKrbsEi8pVfvElemHjsZYSYrT2CiZrATJs27cmpzOfh56qklTy6IJ3vHUKBA_R1MXAkjsiqdz1EtzknU6kbPGR38dRcUAls0wooj6eySP3wvGTdH5aDI6dIEXVeKznByD7D93KdQA" alt="Kids Socks &amp; Vest Pack" class="w-full aspect-[3/4] object-cover">
+          <div class="p-3 flex flex-col gap-1">
+            <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Cottonil Kids</span>
+            <h3 class="font-title text-label-lg text-light-on-surface">Kids 5-Pack</h3>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">AED 22.50</span>
+          </div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+
+</body></html>
